@@ -1,0 +1,1 @@
+export const TMDB_SECRET = 'your_tmdb_key_here';
